@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search | NoteNest</title>
+    <link rel="stylesheet" href="search.css">
+</head>
+<body>
+    
+
+    <!-- Navigation Bar -->
+    
+<nav class="navbar">
+    <h1>Note<span>Nest</span></h1>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="search.html" class="active">Search</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="contact-btn">Contact Us</a>
+    </div>
+</nav>
+
+
+    <!-- Search Section -->
+    <section class="search-section">
+
+        <h2>Find Your Study Materials</h2>
+        <p>Discover notes, notebooks and previous year question papers.</p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                placeholder="Search subjects, notes or question papers...">
+            <button onclick="searchMaterials()">Search</button>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+
+            <select id="category">
+                <option value="all">All Categories</option>
+                <option value="notes">Class Notes</option>
+                <option value="questions">Past Questions</option>
+                <option value="handwritten">Handwritten Notes</option>
+            </select>
+
+            <select id="semester">
+                <option value="all">All Semesters</option>
+                <option value="1">1st Semester</option>
+                <option value="2">2nd Semester</option>
+                <option value="3">3rd Semester</option>
+                <option value="4">4th Semester</option>
+                <option value="5">5th Semester</option>
+                <option value="6">6th Semester</option>
+                <option value="7">7th Semester</option>
+                <option value="8">8th Semester</option>
+            </select>
+
+        </div>
+    </section>
+
+    <!-- Search Results -->
+    <section class="results-section">
+
+        <h2>Available Study Materials</h2>
+
+        <div id="results" class="results-grid"></div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 NoteNest | Learn Together, Grow Together.</p>
+    </footer>
+
+    <script src="js/search.js"></script>
+    
+
+</body>
+</html>
